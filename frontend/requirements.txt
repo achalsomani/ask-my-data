@@ -1,0 +1,2 @@
+# Frontend dependencies are managed by npm. This file is a placeholder.
+# Keep for parity with project guidelines.
